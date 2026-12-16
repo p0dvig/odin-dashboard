@@ -34,8 +34,172 @@ body {
     grid-column: 2;
     grid-row: 1;
     background: #ffffff;
-    padding: 1.25rem 2.25rem 1.5rem;
+    padding: 1.25rem 2.5rem 1.75rem;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+/* Header: top bar */
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    flex: 1;
+    max-width: 540px;
+}
+
+.search .icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    color: #1f2937;
+}
+
+.search input {
+    flex: 1;
+    min-width: 0;
+    height: 2.5rem;
+    padding: 0 1.25rem;
+    border: none;
+    border-radius: 999px;
+    background: #e2e8f0;
+    font: inherit;
+    font-size: 1rem;
+    color: #1f2937;
+}
+
+.search input::placeholder {
+    color: #8a94a3;
+}
+
+.search input:focus-visible {
+    outline: 2px solid #1992d4;
+    outline-offset: 2px;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-shrink: 0;
+}
+
+.icon-btn {
+    display: grid;
+    place-items: center;
+    padding: 0.25rem;
+    border: none;
+    border-radius: 50%;
+    background: none;
+    color: #1f2937;
+    cursor: pointer;
+    transition: color 0.15s ease;
+}
+
+.icon-btn:hover {
+    color: #1992d4;
+}
+
+.icon-btn:focus-visible {
+    outline: 2px solid #1992d4;
+    outline-offset: 2px;
+}
+
+.icon-btn .icon {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.avatar {
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    background: #f0b429;
+}
+
+.avatar-sm {
+    width: 42px;
+    height: 42px;
+}
+
+.user-name {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+/* Header: greeting row */
+.header-greeting {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.greeting-user {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.avatar-lg {
+    width: 72px;
+    height: 72px;
+}
+
+.greeting-small {
+    margin: 0 0 0.15rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.greeting-name {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.btn {
+    padding: 0.6rem 2rem;
+    border: none;
+    border-radius: 999px;
+    background: #1992d4;
+    color: #ffffff;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+    background: #1480bd;
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn:focus-visible {
+    outline: 2px solid #0f6fa6;
+    outline-offset: 2px;
 }
 
 #hero {

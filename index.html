@@ -78,7 +78,44 @@
                 </ul>
             </nav>
         </aside>
-        <div id="header"></div>
+        <header id="header">
+            <div class="header-top">
+                <div class="search">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <input type="search" aria-label="Search" placeholder="Search">
+                </div>
+
+                <div class="user-menu">
+                    <button type="button" class="icon-btn" aria-label="Notifications">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <img class="avatar avatar-sm" src="https://placehold.co/48x48/f0b429/1f2937?text=MO" alt="Morgan Oakley">
+                    <span class="user-name">Morgan Oakley</span>
+                </div>
+            </div>
+
+            <div class="header-greeting">
+                <div class="greeting-user">
+                    <img class="avatar avatar-lg" src="https://placehold.co/96x96/f0b429/1f2937?text=MO" alt="Morgan Oakley">
+                    <div>
+                        <p class="greeting-small">Hi there,</p>
+                        <h2 class="greeting-name">Morgan Oakley (@morgan)</h2>
+                    </div>
+                </div>
+
+                <div class="header-actions">
+                    <button type="button" class="btn">New</button>
+                    <button type="button" class="btn">Upload</button>
+                    <button type="button" class="btn">Share</button>
+                </div>
+            </div>
+        </header>
         <div id="hero"></div>
     </div>
 </body>
