@@ -389,11 +389,12 @@ body {
     margin-bottom: 2.5rem;
 }
 
-#logo img {
+#logo .icon {
     width: 42px;
     height: 42px;
     flex-shrink: 0;
-    filter: brightness(0) invert(1);
+    display: block;
+    color: #ffffff;
 }
 
 #logo h1 {
@@ -439,10 +440,10 @@ body {
     outline-offset: 2px;
 }
 
-.nav-list img {
+.nav-list .icon {
     width: 22px;
     height: 22px;
     flex-shrink: 0;
-    object-fit: contain;
-    filter: brightness(0) invert(1);
+    display: block;
+    color: #ffffff;
 }
